@@ -1,0 +1,36 @@
+{
+  "name": "app-compliance-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency local MCP stdio server for Apple ITMS-91053 PrivacyInfo.xcprivacy XML, Guideline 5.1.2(i) AI consent modals, Chrome MV3 / Firefox 140+ extension disclosures, and 159-model smart hardware region-lock checks.",
+  "license": "MIT",
+  "author": "WebToolsBox Labs",
+  "homepage": "https://privacy-policy-generator.web-tools-box.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kayces/app-compliance-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kayces/app-compliance-mcp/issues"
+  },
+  "bin": {
+    "app-compliance-mcp": "./index.js"
+  },
+  "main": "./index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude-mcp",
+    "cursor-mcp",
+    "privacy-policy",
+    "xcprivacy",
+    "itms-91053",
+    "ios-development",
+    "chrome-extension",
+    "firefox-addon",
+    "region-lock"
+  ]
+}
