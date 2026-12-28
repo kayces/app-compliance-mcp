@@ -1,5 +1,7 @@
 # app-compliance-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kayces-app-compliance-mcp-32faac4c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kayces-app-compliance-mcp-32faac4c)
+
 [![app-compliance-mcp MCP server](https://glama.ai/mcp/servers/kayces/app-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kayces/app-compliance-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-1d4ed8.svg)](package.json)
